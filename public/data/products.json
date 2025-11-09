@@ -1,0 +1,122 @@
+[
+  {
+    "id": 1,
+    "name": "Nimbus Headphones",
+    "brand": "AcoustiX",
+    "price": 29.99,
+    "rating": 4.5,
+    "stock": 50,
+    "image": "nimbus.jpg",
+    "description": "Premium wireless headphones with noise cancellation"
+  },
+  {
+    "id": 2,
+    "name": "Luma Smartwatch",
+    "brand": "Zeit",
+    "price": 74.99,
+    "rating": 4.2,
+    "stock": 35,
+    "image": "luma.jpg",
+    "description": "Advanced smartwatch with health tracking features"
+  },
+  {
+    "id": 3,
+    "name": "PixelGo Action Cam",
+    "brand": "Optica",
+    "price": 129.99,
+    "rating": 4.7,
+    "stock": 0,
+    "image": "pixelgo.jpg",
+    "description": "4K action camera for capturing adventures"
+  },
+  {
+    "id": 4,
+    "name": "Wave Mini Speaker",
+    "brand": "AcoustiX",
+    "price": 19.99,
+    "rating": 4.0,
+    "stock": 75,
+    "image": "wave-mini.jpg",
+    "description": "Compact portable speaker with great sound"
+  },
+  {
+    "id": 5,
+    "name": "Aurora Desk Lamp",
+    "brand": "Lumico",
+    "price": 15.99,
+    "rating": 3.9,
+    "stock": 60,
+    "image": "aurora.jpg",
+    "description": "Modern LED desk lamp with adjustable brightness"
+  },
+  {
+    "id": 6,
+    "name": "Stride Fitness Band",
+    "brand": "Zeit",
+    "price": 24.99,
+    "rating": 4.1,
+    "stock": 45,
+    "image": "stride.jpg",
+    "description": "Fitness tracker with heart rate monitoring"
+  },
+  {
+    "id": 7,
+    "name": "Clip Mic Pro",
+    "brand": "AcoustiX",
+    "price": 11.99,
+    "rating": 4.3,
+    "stock": 90,
+    "image": "clipmic.jpg",
+    "description": "Professional clip-on microphone for clear audio"
+  },
+  {
+    "id": 8,
+    "name": "Casa Smart Plug",
+    "brand": "Lumico",
+    "price": 8.99,
+    "rating": 4.0,
+    "stock": 100,
+    "image": "casa.jpg",
+    "description": "Wi-Fi enabled smart plug for home automation"
+  },
+  {
+    "id": 9,
+    "name": "OptiView 4K Monitor",
+    "brand": "Optica",
+    "price": 229.99,
+    "rating": 4.6,
+    "stock": 25,
+    "image": "optiview.jpg",
+    "description": "Professional 4K monitor with stunning colors"
+  },
+  {
+    "id": 10,
+    "name": "Trail Earbuds",
+    "brand": "AcoustiX",
+    "price": 16.99,
+    "rating": 3.8,
+    "stock": 0,
+    "image": "trail.jpg",
+    "description": "Sports earbuds for active lifestyles"
+  },
+  {
+    "id": 11,
+    "name": "Zen Keyboard",
+    "brand": "Lumico",
+    "price": 27.99,
+    "rating": 4.4,
+    "stock": 40,
+    "image": "zenkb.jpg",
+    "description": "Ergonomic mechanical keyboard with RGB lighting"
+  },
+  {
+    "id": 12,
+    "name": "Frame Lite Webcam",
+    "brand": "Optica",
+    "price": 13.99,
+    "rating": 3.7,
+    "stock": 65,
+    "image": "framelite.jpg",
+    "description": "HD webcam with auto-focus and low light enhancement"
+  }
+]
